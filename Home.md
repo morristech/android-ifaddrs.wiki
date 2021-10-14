@@ -8,6 +8,7 @@ After debug and trace,
 I found at:
 
 https://github.com/morristech/android-ifaddrs/blob/8f9a87cd8d1a9c0cd1219f1ab9ef4ad1947cae30/ifaddrs.c#L473
+
 char l_mask[16] = {0};
 
 I change this line to:
